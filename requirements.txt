@@ -1,0 +1,8 @@
+torch>=1.12
+torchvision>=0.13
+tqdm
+numpy
+Pillow
+wandb
+einops
+thop>=0.1.1
